@@ -1,143 +1,68 @@
-@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Pixelify+Sans:wght@400..700&display=swap');
+<!DOCTYPE html>
+<html lang="nl">
 
-* {
-    font-family: "Pixelify Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-style: normal;
-}
+<head>
+	<meta charset="UTF-8">
+	<meta name="author" content="jouw naam">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Howdy FED2526</title>
 
-body {
-    background-color: bisque;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+	<link href="styles/style.css" rel="stylesheet">
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
 
-    /* font */
-    /* font-family: "Pixelify Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-style: normal; */
+<body>
+	<!-- Header styling-->
+	<header>
+		<nav>
+			<ul>
+				<li><a href="shop.html">Shop</a></li>
+				<li><a href="creators.html">Creators</a></li>
+				<li><a href="events.html">Events</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
 
-    /* height for mobile */
-    width: 100%;
-    min-height: 100vh;
-}
+			<a href="index.html">The Creative Lab</a>
 
-main {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    max-width: 500px;
-    margin: 0 auto;
-}
+			<ul>
+				<li><a href="search.html">Search</a></li>
+				<li><a href="account.html">Account</a></li>
+				<li><a href="cart.html">Cart</a></li>
+			</ul>
+		</nav>
+	</header>
 
-/* individual */
-h1 {
-    color: green;
-}
+	<!-- hero image (video) styling -->
+	<section>
 
-h2 {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    align-items: center;
-}
+		<video autoplay muted loop playsinline>
+			<source src="images/hero-video.mp4" type="video/mp4">
+			<p>hi</p>
+		</video>
 
+		<div>
+			<h1>
+				Online home of 80+ sustainable creators
+				in fashion, art &amp; design
+			</h1>
 
-#gameText {
-    color: red;
-}
+			<a href="shop.html">Shop now</a>
+			<a href="creators.html">Creators</a>
+		</div>
 
+	</section>
 
-/* smallest elements */
+	<!-- section 1 h2 text -->
 
-img {
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    align-items: center;
-}
+	<!-- part 2: clothing, accesories, interior, art images with links -->
 
-/* The styling of the button self */
-button {
-    width: 120px;
-    height: 40px;
-    border: 10px;
-    border-radius: 10px;
-    background-color: lightgreen;
-    margin-bottom: 10px;
-    justify-content: center;
-}
+	<!-- part 3: Carroucel 1 -->
 
-/* How the buttons are styled in the section (placement) */
-.buttons {
-    /* placement */
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: row;
-    align-items: center;
-    margin: 10px;
-    padding: 10px;
-
-}
-
-#resetBtn {
-    width: 400px;
-    height: 40px;
-    border: 10px;
-    border-radius: 10px;
-    background-color: red;
-    color: white;
-    margin-bottom: 10px;
-    justify-content: center;
-
-}
-
-/* the styling of what happens on hover */
-button:hover {
-    background-color: lightpink;
-    border-radius: 10px;
-}
-
-#resetBtn:hover {
-    background-color: darkred;
-    border-radius: 10px;
-}
-
-section {
-    width: 100%;
-    max-width: 450px;
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-}
-
-/* stats */
-
-.stats-container {
-    background-color: rgb(175, 242, 175);
-    width: 100%;
-    border-radius: 10px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    margin: 10px;
-    padding: 10px;
-    margin-left: 10px;
-}
+	<!-- Evengt annoucement -->
 
 
-#waterBar,
-#sunBar,
-#happyBar {
-    border-radius: 10px;
-    background-color: white;
-    width: 100%;
-    max-width: 300px;
-    height: 20px;
-    overflow: hidden;
-}
+<script defer src="scripts/script.js"></script>
+</body>
+
+</html>
